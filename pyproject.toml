@@ -1,0 +1,7 @@
+[project]
+name = "veccache-cli"
+version = "0.1.0"
+description = "Content-addressed SQLite cache for text-to-vector responses."
+requires-python = ">=3.10"
+authors = [{ name = "Claire Foster" }]
+dependencies = []
